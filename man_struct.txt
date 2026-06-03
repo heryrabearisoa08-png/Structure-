@@ -1,0 +1,5 @@
+./struct trier (pour trier)
+./struct modifier (pour modifier)
+./struct ajouter (pour ajouter)
+./struct rechercher (pour rechercher)
+./struct supprimer (pour supprimer)
